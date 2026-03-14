@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global app styles */
+body {
+  @apply bg-slate-950 text-slate-100 antialiased;
+}
+
+.glass-card {
+  @apply bg-slate-900/70 border border-slate-800/80 backdrop-blur-md rounded-2xl shadow-lg;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-lg bg-brand-500 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-brand-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950 disabled:cursor-not-allowed disabled:opacity-60;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center rounded-lg border border-slate-700 bg-slate-900 px-4 py-2 text-sm font-semibold text-slate-100 shadow-sm transition hover:bg-slate-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950;
+}
+
+.input {
+  @apply w-full rounded-lg border border-slate-700 bg-slate-900 px-3 py-2 text-sm text-slate-100 shadow-sm outline-none transition placeholder:text-slate-500 focus:border-brand-500 focus:ring-1 focus:ring-brand-500;
+}
+
+.page-grid {
+  @apply mx-auto flex min-h-screen max-w-7xl flex-col md:flex-row;
+}
+
+.sidebar {
+  @apply flex w-full flex-shrink-0 items-center justify-between border-b border-slate-800 bg-slate-950/80 px-4 py-3 backdrop-blur md:h-screen md:w-64 md:flex-col md:items-stretch md:border-b-0 md:border-r;
+}
+
+.sidebar-nav {
+  @apply mt-4 flex flex-row gap-2 md:mt-8 md:flex-col;
+}
+
+.sidebar-link {
+  @apply flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-medium text-slate-300 transition hover:bg-slate-800 hover:text-white;
+}
+
+.sidebar-link-active {
+  @apply bg-brand-600 text-white hover:bg-brand-700;
+}
+
+.main-content {
+  @apply flex-1 bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 px-4 py-4 md:px-8 md:py-6;
+}
+
